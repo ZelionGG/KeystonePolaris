@@ -13,5 +13,16 @@ KeystonePolaris.CATACLYSM_DUNGEON_DATA = {
             {3, 81.26, true, 3, 2618},
             {4, 100, true, 4, 2619}
         }
-    }
+    },
+    SC = { -- The Stonecore
+        id = 541,
+        mapID = 725,
+        displayName = "The Stonecore",
+        bosses = {
+            {1, 0, false, 1, 110, "Corborus", 43438},
+            {2, 0, false, 2, 111, "Slabhide", 43214},
+            {3, 0, false, 3, 112, "Ozruk", 42188},
+            {4, 100, true, 4, 113, "High Priestess Azil", 42333},
+        }
+    },
 }

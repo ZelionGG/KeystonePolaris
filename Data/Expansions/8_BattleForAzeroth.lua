@@ -59,5 +59,16 @@ KeystonePolaris.BFA_DUNGEON_DATA = {
             {3, 95.07, false, 3, 2170, "The Council of Tribes", {269811, 269808, 269810}}, -- The Council of Tribes
             {4, 100,   true,  4, 2172, "Dazar, The First King", 136160}, -- King Dazar
         }
-    }
+    },
+    UR = { -- The Underrot
+        id = 251,
+        mapID = 1841,
+        teleportID = 410074, -- Path of Festering Rot
+        bosses = {
+            {1, 0, false, 1, 2157, "Elder Leaxa", 131318},
+            {2, 0, false, 2, 2131, "Cragmaw the Infested", 131817},
+            {3, 0, false, 3, 2130, "Sporecaller Zancha", 131383},
+            {4, 100, true, 4, 2158, "Unbound Abomination", 133007},
+        }
+    },
 }

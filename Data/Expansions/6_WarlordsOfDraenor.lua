@@ -13,5 +13,17 @@ KeystonePolaris.WOD_DUNGEON_DATA = {
             {3, 60.09, false, 3, 967, "Rukhran", 76143},
             {4, 100,   true,  4, 968, "High Sage Viryx", 76266}
         }
-    }
+    },
+    ID = { -- Iron Docks
+        id = 169,
+        mapID = 1195,
+        displayName = "Iron Docks",
+        teleportID = 159896, -- Path of the Iron Prow
+        bosses = {
+            {1, 0, false, 1, 1235, "Fleshrender Nok'gar", 81305},
+            {2, 0, false, 2, 1236, "Grimrail Enforcers", {80816, 80805, 80808}}, -- Ahri'ok Dugru, Makogg Emberblade, Neesa Nox
+            {3, 0, false, 3, 1237, "Oshir", 79852},
+            {4, 100, true, 4, 1238, "Skulloc", 83612},
+        }
+    },
 }
