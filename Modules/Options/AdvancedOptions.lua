@@ -215,11 +215,12 @@ function KeystonePolaris:GetAdvancedOptions()
         return math.floor((target - current) / 86400)
     end
 
-    local function GetSeasonCountdownText(daysUntil, prefixKey, withIcon, targetDate)
+    local function GetSeasonCountdownText(daysUntil, prefixKey, withIcon, targetDate, announceSoon)
         local iconPrefix = withIcon and
                                "|TInterface\\OptionsFrame\\UI-OptionsFrame-NewFeatureIcon:16:16:0:0|t " or
                                ""
         if targetDate == "TBD" then
+            if announceSoon ~= true then return nil end
             -- Call sites pass SEASON_STARTS_IN / SEASON_ENDS_IN; TBD keys omit "_IN".
             local tbdKey = prefixKey:gsub("_IN$", "") .. "_SOON_TBD"
             return iconPrefix .. L[tbdKey]
@@ -421,7 +422,9 @@ function KeystonePolaris:GetAdvancedOptions()
         end
 
         local daysUntilEnd = currentSeasonEnd and GetDaysUntil(currentSeasonEnd)
-        local countdownText = GetSeasonCountdownText(daysUntilEnd, "SEASON_ENDS_IN", true, currentSeasonEnd)
+        local currentSeasonTable = currentSeasonId and self[currentSeasonId .. "_DUNGEONS"]
+        local countdownText = GetSeasonCountdownText(daysUntilEnd, "SEASON_ENDS_IN", true, currentSeasonEnd,
+            currentSeasonTable and currentSeasonTable.announce_soon)
         local hasEndSoon = countdownText ~= nil
         currentSeasonTitle = "|cff40E0D0" .. L["CURRENT_SEASON"] .. "|r - |cffbbbbbb" .. FormatSeasonDate(currentSeasonStart)
         if currentSeasonEnd and currentSeasonEnd ~= "" then
@@ -499,8 +502,9 @@ function KeystonePolaris:GetAdvancedOptions()
         nextSeasonTitle = "|cffff5733" .. L["NEXT_SEASON"] .. "|r - |cffbbbbbb" .. FormatSeasonDate(nextSeasonDate)
         local nextSeasonAlertText
         local nextSeasonEnd
+        local nextSeasonTable
         if nextSeasonId then
-            local nextSeasonTable = self[nextSeasonId .. "_DUNGEONS"]
+            nextSeasonTable = self[nextSeasonId .. "_DUNGEONS"]
             if nextSeasonTable and nextSeasonTable.end_date then
                 local portal = C_CVar.GetCVar("portal")
                 if type(nextSeasonTable.end_date) == "table" then
@@ -518,7 +522,8 @@ function KeystonePolaris:GetAdvancedOptions()
         end
         nextSeasonTitle = nextSeasonTitle .. "|r"
         local nextSeasonDaysUntilStart = nextSeasonDate and GetDaysUntil(nextSeasonDate)
-        nextSeasonAlertText = GetSeasonCountdownText(nextSeasonDaysUntilStart, "SEASON_STARTS_IN", true, nextSeasonDate)
+        nextSeasonAlertText = GetSeasonCountdownText(nextSeasonDaysUntilStart, "SEASON_STARTS_IN", true, nextSeasonDate,
+            nextSeasonTable and nextSeasonTable.announce_soon)
         nextSeasonListTitle = nextSeasonTitle
         if nextSeasonAlertText then
             nextSeasonListTitle = "|TInterface\\OptionsFrame\\UI-OptionsFrame-NewFeatureIcon:16:16:0:0|t " ..
@@ -626,7 +631,8 @@ function KeystonePolaris:GetAdvancedOptions()
         -- Collect dungeon keys
         local remixDungeons = {}
         for id, enabled in pairs(data) do
-            if id ~= "expansion" and id ~= "start_date" and id ~= "end_date" and enabled then
+            if id ~= "expansion" and id ~= "start_date" and id ~= "end_date"
+                and id ~= "is_remix" and id ~= "announce_soon" and enabled then
                     local dungeonKey = self:GetDungeonKeyById(id)
                     if dungeonKey then
                         table.insert(remixDungeons, {key = dungeonKey, id = id})
