@@ -10,11 +10,11 @@ KeystonePolaris.Changelog["3.12.4"] = {
         ["zhTW"] = {},
         ["enUS"] = {
             title = "|TInterface\\OptionsFrame\\UI-OptionsFrame-NewFeatureIcon:16:16:0:0|t Version 3.12.4 - Midnight season 3 prep|r",
-            text = "Version 3.12.4 prepares the Midnight Mythic+ season 3 dungeon pool (start date TBD), including the new [Thraegar's Stand] dungeon and the returning instances from current or earlier expansions.",
+            text = "Version 3.12.4 prepares the Midnight Mythic+ season 3 dungeon pool (start date TBD), including the new [Thraegar's Stand] dungeon and the returning instances from current or earlier expansions. Thank you [Hollicsh] for the updated Russian translation.",
         },
         ["frFR"] = {
             title = "|TInterface\\OptionsFrame\\UI-OptionsFrame-NewFeatureIcon:16:16:0:0|t Version 3.12.4 - Préparation Midnight saison 3|r",
-            text = "La version 3.12.4 prépare la rotation de donjons Midnight de la saison 3 de Mythique+ (date de début à confirmer), avec le nouveau donjon [Ferté des Thraegars] et les instances de l'extension actuelle ou antérieure.",
+            text = "La version 3.12.4 prépare la rotation de donjons Midnight de la saison 3 de Mythique+ (date de début à confirmer), avec le nouveau donjon [Ferté des Thraegars] et les instances de l'extension actuelle ou antérieure. Merci à [Hollicsh] pour la mise à jour de la traduction russe.",
         },
         ["koKR"] = {},
         ["ruRU"] = {},
@@ -70,8 +70,12 @@ KeystonePolaris.Changelog["3.12.4"] = {
     improvment = {
         ["zhCN"] = {},
         ["zhTW"] = {},
-        ["enUS"] = {},
-        ["frFR"] = {},
+        ["enUS"] = {
+            "Russian translation updated, thank you [Hollicsh].",
+        },
+        ["frFR"] = {
+            "Traduction russe mise à jour, merci à [Hollicsh].",
+        },
         ["koKR"] = {},
         ["ruRU"] = {},
         ["deDE"] = {},
