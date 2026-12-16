@@ -238,6 +238,7 @@ end
 --   - a table keyed by portal (US/EU) with optional "default"
 -- end_date "TBD" is treated like a missing end_date for scheduling, but the
 -- UI can still display it as an announced-but-unknown end.
+-- TBD dates only show the starts/ends soon options alert when announce_soon is true.
 local function ResolveSeasonDate(dateValue)
     if not dateValue then return nil end
     if type(dateValue) ~= "table" then return dateValue end

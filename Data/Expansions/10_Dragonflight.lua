@@ -29,11 +29,10 @@ KeystonePolaris.DF_DUNGEON_DATA = {
         mapID = 2451,
         teleportID = 393222, -- Path of the Watcher's Legacy
         bosses = {
-            {1, 0, false, 1, 2475, "The Lost Dwarves", {184582, 184581, 184580}}, -- Eric, Baelog, Olaf
-            {2, 0, false, 2, 2487, "Bromach", 184018},
-            {3, 0, false, 3, 2484, "Sentinel Talondras", 184124},
-            {4, 0, false, 4, 2476, "Emberon", 184422},
-            {5, 100, true, 5, 2479, "Chrono-Lord Deios", 184125},
+            {1, 0,   false, 1, 2487, "Bromach", 184018},
+            {2, 0,   false, 2, 2484, "Sentinel Talondras", 184124},
+            {3, 0,   false, 3, 2476, "Emberon", 184422},
+            {4, 100, true,  4, 2479, "Chrono-Lord Deios", 184125},
         }
     },
 }
