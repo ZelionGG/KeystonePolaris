@@ -68,5 +68,16 @@ KeystonePolaris.SL_DUNGEON_DATA = {
             {3, 92.49, true, 3, 2411},
             {4, 100, true, 4, 2413}
         }
-    }
+    },
+    SD = { -- Sanguine Depths
+        id = 380,
+        mapID = 2284,
+        teleportID = 354469, -- Path of the Stone Warden
+        bosses = {
+            {1, 0, false, 1, 2388, "Kryxis the Voracious", 162100},
+            {2, 0, false, 2, 2415, "Executor Tarvold", 162103},
+            {3, 0, false, 3, 2421, "Grand Proctor Beryllia", 162102},
+            {4, 100, true, 4, 2407, "General Kaal", 165318},
+        }
+    },
 }

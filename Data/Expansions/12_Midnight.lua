@@ -123,4 +123,16 @@ KeystonePolaris.MIDNIGHT_DUNGEON_DATA = {
             {3, 100,  true,  3, 3458, "Zul'jan", 259447}, -- Zul'jan
         }
     },
+    TS = { -- Thraegar's Stand
+        id = 593,
+        mapID = 3062,
+        lfgID = 3411,
+        displayName = "Thraegar's Stand",
+        teleportID = 1326003,
+        bosses = {
+            {1, 0, false, 1, 2913, "Cragcleaver and Foreman Sullk"}, -- Deepskar Foremen
+            {2, 0, false, 2, 2914, "Monokk"},
+            {3, 100, true, 3, 2915, "Stenvarg the Inevitable"}, -- journal: Stenvarg
+        }
+    },
 }

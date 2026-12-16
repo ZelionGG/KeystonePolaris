@@ -9,6 +9,11 @@ KeystonePolaris.MIDNIGHT_2_DUNGEONS = {
         EU = "2026-08-19",
         default = "2026-08-19"
     },
+    --[[ end_date = {
+        US = "TBD",
+        EU = "TBD",
+        default = "TBD"
+    }, ]]
     -- Midnight dungeons
     [587] = true, -- Murder Row
     [586] = true, -- Den of Nalorakk

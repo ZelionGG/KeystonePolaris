@@ -7,4 +7,5 @@
   <!-- Midnight -->
    <Script file="Midnight/Midnight_1.lua"/>
    <Script file="Midnight/Midnight_2.lua"/>
+   <Script file="Midnight/Midnight_3.lua"/>
 </Ui>

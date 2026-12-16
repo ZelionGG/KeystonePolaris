@@ -23,5 +23,17 @@ KeystonePolaris.DF_DUNGEON_DATA = {
             {2, 74.77, true,  2, 2485, "Kokia Blazehoof", 189232}, -- Kokia Blazehoof
             {3, 100,   true,  3, 2503, "Kyrakka and Erkhart Stormvein", {199790, 199791}}, -- Kyrakka and Erkhart Stormvein
         }
-    }
+    },
+    ULT = { -- Uldaman: Legacy of Tyr
+        id = 403,
+        mapID = 2451,
+        teleportID = 393222, -- Path of the Watcher's Legacy
+        bosses = {
+            {1, 0, false, 1, 2475, "The Lost Dwarves", {184582, 184581, 184580}}, -- Eric, Baelog, Olaf
+            {2, 0, false, 2, 2487, "Bromach", 184018},
+            {3, 0, false, 3, 2484, "Sentinel Talondras", 184124},
+            {4, 0, false, 4, 2476, "Emberon", 184422},
+            {5, 100, true, 5, 2479, "Chrono-Lord Deios", 184125},
+        }
+    },
 }
