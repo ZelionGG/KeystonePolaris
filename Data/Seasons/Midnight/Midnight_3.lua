@@ -19,7 +19,7 @@ KeystonePolaris.MIDNIGHT_3_DUNGEONS = {
     -- Dragonflight dungeons
     [403] = true, -- Uldaman: Legacy of Tyr
     -- Battle for Azeroth dungeons
-    [251] = true, -- The Underrot 
+    [251] = true, -- The Underrot
     -- Warlords of Draenor dungeons
     [169] = true, -- Iron Docks
     -- Cataclysm dungeons
