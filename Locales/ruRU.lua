@@ -354,7 +354,7 @@ L["IMPORT_PROFILE_SUCCESS"] = "Профиль импортирован в «%s»
 L["IMPORT_PROFILE_ERROR"] = "Неверная строка импорта профиля."
 L["IMPORT_PROFILE_UNKNOWN_VERSION"] = "Неподдерживаемая версия экспорта профиля."
 L["IMPORT_PROFILE_EXISTS"] = "Профиль «%s» уже существует и будет перезаписан."
-L["IMPORT_PROFILE_USE_INTERFACE"] = "Для строк профиля используйте «Профили → Импортировать профиль»."
+L["IMPORT_PROFILE_USE_INTERFACE"] = "Для строк профиля используйте «Профили -> Импортировать профиль»."
 
 -- MDT Integration
 
